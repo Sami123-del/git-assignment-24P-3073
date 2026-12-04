@@ -7,3 +7,4 @@ Roll No: 24P-3073
 javac *.java
 java GradeTracker
 ```
+Requires Java (JDK) to be installed.
